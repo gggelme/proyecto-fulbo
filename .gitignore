@@ -1,0 +1,13 @@
+# Ignorar el entorno virtual (Pesado e innecesario en la nube)
+venv/
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Ignorar logs (Se generan al ejecutar, no necesitas guardarlos)
+logs/
+
+# Ignorar datos temporales o crudos (Opcional, pero recomendado si pesan mucho)
+data/temp/
+data/raw_html/
